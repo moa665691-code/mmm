@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rounded Cinema Screen Badge -->
+    <path
+        android:fillColor="#F7F5F2"
+        android:pathData="M34,29h40c6.627,0 12,5.373 12,12v26c0,6.627 -5.373,12 -12,12H34c-6.627,0 -12,-5.373 -12,-12V41c0,-6.627 5.373,-12 12,-12z" />
+    <!-- Subtle Inner Play Triangle -->
+    <path
+        android:fillColor="#111318"
+        android:pathData="M48.5,43.2c0,-1.8 1.9,-2.9 3.5,-2l16.6,9.8c1.5,0.9 1.5,3.1 0,4L52,64.8c-1.6,0.9 -3.5,-0.2 -3.5,-2V43.2z" />
+    <!-- Warm Golden Accent Dot -->
+    <path
+        android:fillColor="#F4B284"
+        android:pathData="M36,39.5m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>

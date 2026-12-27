@@ -1,0 +1,6 @@
+{
+  "name": "CineFlow",
+  "description": "A cinematic, minimal dark video player with fluid gestures, library folders, recently played resume, playlists, and favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
